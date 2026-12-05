@@ -1,17 +1,17 @@
 {
   "harvard-admissions": {
     "hash": "63173516f9017995c3a06b5ab9b807c6ae1d08ff567e8347df105d76f190e1d7",
-    "fetchedAt": "2026-12-04T11:02:46Z",
+    "fetchedAt": "2026-12-05T03:38:19Z",
     "url": "https://summer.harvard.edu/high-school/admissions/"
   },
   "brown-apply": {
     "hash": "91cf531a910bd7650d02f4ac43a636c4471e94899199878247d7b8cc9c546441",
-    "fetchedAt": "2026-12-04T11:02:46Z",
+    "fetchedAt": "2026-12-05T03:38:19Z",
     "url": "https://precollege.brown.edu/apply"
   },
   "yygs-deadlines": {
     "hash": "3f251f7ab6244fb607bd0e13a70a55139149ce8aed5944628af477ef35ec299f",
-    "fetchedAt": "2026-12-04T11:02:46Z",
+    "fetchedAt": "2026-12-05T03:38:19Z",
     "url": "https://globalscholars.yale.edu/application-deadlines"
   },
   "yygs-status": {
@@ -30,8 +30,8 @@
     "url": "https://sce.cornell.edu/pc-dates-summer/"
   },
   "dartmouth-apply": {
-    "hash": "647ceee135afda7cf550397ef607d12145bd5c7a874980d358169f0be7902ffc",
-    "fetchedAt": "2026-12-04T11:02:46Z",
+    "hash": "de72209532aed4b2c004019b834d62e073942232f8e08153a1c352eb3d42f754",
+    "fetchedAt": "2026-12-05T03:38:19Z",
     "url": "https://precollege.dartmouth.edu/apply"
   },
   "nyu-tisch": {
@@ -46,7 +46,7 @@
   },
   "stanford-summer-humanities": {
     "hash": "38fd0ada6f12dad1bb714a6b4d44cbf68d9292af26a21c811d14446349a49d9b",
-    "fetchedAt": "2026-12-04T11:02:46Z",
+    "fetchedAt": "2026-12-05T03:38:19Z",
     "url": "https://summerhumanities.spcs.stanford.edu/admissions-humanities"
   }
 }
