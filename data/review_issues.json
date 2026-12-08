@@ -42,6 +42,6 @@
   {
     "key": "stanford-summer-humanities",
     "title": "[review] stanford-summer-humanities",
-    "body": "Source: https://summerhumanities.spcs.stanford.edu/admissions-humanities\n\nCollector did not publish new data.\n\nReason: Automated candidate conflicts with a manual override"
+    "body": "Source: https://summerhumanities.spcs.stanford.edu/admissions-humanities\n\nCollector did not publish new data.\n\nReason: 403 Client Error: Forbidden for url: https://summerhumanities.spcs.stanford.edu/admissions-humanities"
   }
 ]
