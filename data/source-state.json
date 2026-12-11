@@ -1,17 +1,17 @@
 {
   "harvard-admissions": {
     "hash": "b7841dd2bd46f27f9dea9a87f3e4b02600874e4ebfb42f6bd1783e029e9e1fbe",
-    "fetchedAt": "2026-12-10T10:22:19Z",
+    "fetchedAt": "2026-12-11T11:33:36Z",
     "url": "https://summer.harvard.edu/high-school/admissions/"
   },
   "brown-apply": {
     "hash": "91cf531a910bd7650d02f4ac43a636c4471e94899199878247d7b8cc9c546441",
-    "fetchedAt": "2026-12-10T10:22:19Z",
+    "fetchedAt": "2026-12-11T11:33:36Z",
     "url": "https://precollege.brown.edu/apply"
   },
   "yygs-deadlines": {
     "hash": "3f251f7ab6244fb607bd0e13a70a55139149ce8aed5944628af477ef35ec299f",
-    "fetchedAt": "2026-12-10T10:22:19Z",
+    "fetchedAt": "2026-12-11T11:33:36Z",
     "url": "https://globalscholars.yale.edu/application-deadlines"
   },
   "yygs-status": {
@@ -31,7 +31,7 @@
   },
   "dartmouth-apply": {
     "hash": "de72209532aed4b2c004019b834d62e073942232f8e08153a1c352eb3d42f754",
-    "fetchedAt": "2026-12-10T10:22:19Z",
+    "fetchedAt": "2026-12-11T11:33:36Z",
     "url": "https://precollege.dartmouth.edu/apply"
   },
   "nyu-tisch": {
