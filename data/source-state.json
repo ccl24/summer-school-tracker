@@ -1,17 +1,17 @@
 {
   "harvard-admissions": {
     "hash": "1c5675a33b4899a79f64388deb6dee0b3fa1e8f2a46b2311bbec568ec6655f7d",
-    "fetchedAt": "2026-12-18T01:29:17Z",
+    "fetchedAt": "2026-12-19T01:16:25Z",
     "url": "https://summer.harvard.edu/high-school/admissions/"
   },
   "brown-apply": {
     "hash": "91cf531a910bd7650d02f4ac43a636c4471e94899199878247d7b8cc9c546441",
-    "fetchedAt": "2026-12-18T01:29:17Z",
+    "fetchedAt": "2026-12-19T01:16:25Z",
     "url": "https://precollege.brown.edu/apply"
   },
   "yygs-deadlines": {
     "hash": "3f251f7ab6244fb607bd0e13a70a55139149ce8aed5944628af477ef35ec299f",
-    "fetchedAt": "2026-12-18T01:29:17Z",
+    "fetchedAt": "2026-12-19T01:16:25Z",
     "url": "https://globalscholars.yale.edu/application-deadlines"
   },
   "yygs-status": {
